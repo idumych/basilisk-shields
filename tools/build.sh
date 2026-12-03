@@ -16,5 +16,5 @@ done
 mkdir -p dist
 out=dist/shields-$version.xpi
 rm -f "$out"
-zip -q -X -r "$out" install.rdf bootstrap.js chrome.manifest LICENSE modules content skin locale
+zip -q -X -r "$out" install.rdf bootstrap.js chrome.manifest LICENSE icon.png icon64.png modules content skin locale
 echo "$out"
