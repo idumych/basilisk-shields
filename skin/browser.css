@@ -1,0 +1,64 @@
+/* This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this
+ * file, You can obtain one at http://mozilla.org/MPL/2.0/.
+ * Copyright 2026, Ian Dumych, idumych@gmail.com. */
+
+@namespace url("http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul");
+
+/* Registered for every document: apply to the browser window only. */
+@-moz-document url("chrome://browser/content/browser.xul") {
+  #shields-button {
+    -moz-box-align: center;
+    padding: 0 3px;
+    cursor: default;
+  }
+  #shields-button[hidden="true"] {
+    display: none;
+  }
+  #shields-button-icon {
+    width: 16px;
+    height: 16px;
+    list-style-image: url("chrome://shields/skin/shield-on.svg");
+  }
+  #shields-button[state="off"] > #shields-button-icon,
+  #shields-button[state="disabled"] > #shields-button-icon {
+    list-style-image: url("chrome://shields/skin/shield-off.svg");
+  }
+  #shields-button-badge {
+    margin: 0 0 0 2px;
+    padding: 0 3px;
+    min-width: 0;
+    border-radius: 6px;
+    font-size: 9px;
+    line-height: 12px;
+    background-color: #d04020;
+    color: white;
+  }
+  #shields-button-badge[value=""] {
+    display: none;
+  }
+  #shields-panel-box {
+    width: 22em;
+    padding: 8px 10px;
+  }
+  #shields-panel-site {
+    font-weight: bold;
+    font-size: 1.15em;
+    margin-bottom: 6px;
+  }
+  #shields-panel-status {
+    margin: 4px 6px;
+    color: GrayText;
+  }
+  #shields-panel-count {
+    margin: 6px 6px 2px;
+    font-weight: bold;
+  }
+  .shields-panel-host {
+    margin: 1px 6px 1px 14px;
+    font-size: 0.9em;
+  }
+  #shields-panel-hosts {
+    margin-bottom: 8px;
+  }
+}

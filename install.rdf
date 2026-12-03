@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- This Source Code Form is subject to the terms of the Mozilla Public
+   - License, v. 2.0. If a copy of the MPL was not distributed with this
+   - file, You can obtain one at http://mozilla.org/MPL/2.0/.
+   - Copyright 2026, Ian Dumych, idumych@gmail.com. -->
+<RDF xmlns="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:em="http://www.mozilla.org/2004/em-rdf#">
+  <Description about="urn:mozilla:install-manifest">
+    <em:id>shields@idumych.github.io</em:id>
+    <em:type>2</em:type>
+    <em:name>Shields</em:name>
+    <em:version>0.1.0</em:version>
+    <em:description>Blocks ads and trackers, hides leftover ad boxes, skips AMP pages and tracking redirects. Per-site switch in the address bar.</em:description>
+    <em:creator>Ian Dumych</em:creator>
+    <em:homepageURL>https://github.com/idumych/basilisk-shields</em:homepageURL>
+    <em:bootstrap>true</em:bootstrap>
+    <em:multiprocessCompatible>false</em:multiprocessCompatible>
+    <em:optionsURL>chrome://shields/content/options.xhtml</em:optionsURL>
+    <em:optionsType>3</em:optionsType>
+    <em:iconURL>chrome://shields/skin/icon.svg</em:iconURL>
+
+    <!-- Basilisk -->
+    <em:targetApplication>
+      <Description>
+        <em:id>{ec8030f7-c20a-464f-9b0e-13a3a9e97384}</em:id>
+        <em:minVersion>52.0</em:minVersion>
+        <em:maxVersion>52.*</em:maxVersion>
+      </Description>
+    </em:targetApplication>
+  </Description>
+</RDF>

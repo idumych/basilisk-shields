@@ -1,0 +1,4 @@
+content  shields  content/
+skin     shields  classic/1.0  skin/
+locale   shields  en-US        locale/en-US/
+resource shields  modules/

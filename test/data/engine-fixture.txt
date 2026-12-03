@@ -1,0 +1,39 @@
+[Adblock Plus 2.0]
+! Title: Shields engine test fixture
+! This Source Code Form is subject to the terms of the Mozilla Public
+! License, v. 2.0. If a copy of the MPL was not distributed with this
+! file, You can obtain one at http://mozilla.org/MPL/2.0/.
+# a hosts-style comment line
+||ads.example.com^
+||tracker.example.net^$third-party
+||cdn.example.org/ads/*$script,image
+@@||cdn.example.org/ads/allowed.js$script
+/banner/*/img^
+-ad-unit.
+|https://exact.example.com/start
+.swf|
+||regex.example.com^$domain=news.example|~sports.news.example
+/\/pixel\d+\.gif$/$image
+||strong.example.com^$important
+@@||strong.example.com^
+||dead.example.com^
+||dead.example.com^$badfilter
+@@||quiet.example^$generichide
+@@||silent.example^$elemhide
+@@||trusted.example^$document
+||popups.example.com^$popup
+||csp.example.com^$csp=script-src 'none'
+||redirect.example.com/x.js$redirect=noopjs
+##.generic-ad
+###top-banner
+example.com##.site-ad
+example.com,~shop.example.com##.promo
+~nohide.example##.widely-hidden
+example.com#@#.generic-ad
+news.*##.entity-ad
+example.com##+js(nowebrtc)
+example.com#?#.ad:-abp-has(.sponsor)
+example.com##.ad:has(> .x)
+example.com#$#body { color: red }
+example.com##^script:has-text(ads)
+#@#.generic-ad
